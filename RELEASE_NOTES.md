@@ -1,3 +1,11 @@
+# Doorbell Overlay 0.3.2
+
+- Restored native entity pickers for camera settings (`doorbellCameraEntity` and `doorbellCameraEntity2`):
+  - Configured with `type: "entity"`, `"domain": "camera"`, and `"includeHidden": true` (leveraging Kiosk Satellite 2026.10.41+ #1157).
+  - Users can now select camera entities directly from the touch entity picker in the UI instead of typing entity IDs.
+  - Camera entities marked as hidden in Home Assistant are fully supported and will not be flagged as missing.
+- Enabled `"includeHidden": true` across triggers and visibility settings (`visibilityEntity`, `doorbellEntity`, `doorbellEntity2`) so hidden helper sensors can be picked seamlessly.
+
 # Doorbell Overlay 0.3.1
 
 - Converted camera entity settings (`doorbellCameraEntity` and `doorbellCameraEntity2`) from `type: "entity"` to `type: "string"`:
